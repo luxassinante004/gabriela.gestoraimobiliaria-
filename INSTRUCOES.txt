@@ -1,0 +1,16 @@
+PROJETO PRONTO — GABRIELA MEDEIROS
+
+1. Envie todos os arquivos internos desta pasta para o repositório GitHub.
+2. Ative o GitHub Pages na branch main e pasta /(root).
+3. O arquivo CNAME já contém:
+   www.gabrielagestoraimobiliaria.com.br
+4. Teste primeiro a URL do GitHub Pages.
+5. Depois configure o domínio no Registro.br.
+6. Não altere o arquivo app-config.js sem necessidade.
+7. Após cada atualização, aguarde o deploy e use Ctrl + F5 no computador.
+
+DADOS:
+WhatsApp: 5583987476588
+E-mail: gabriela.gestoraimobiliaria@gmail.com
+Instagram: https://www.instagram.com/gabriela.gestoraimobiliaria/
+Imóveis: https://luxmercadoimoveispb.com.br?id=c014-gabriela-medeiros-gestora-imob
