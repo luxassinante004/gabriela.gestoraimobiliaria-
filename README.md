@@ -21,3 +21,6 @@ Projeto de cartão digital responsivo e PWA.
 ## Cache
 
 gabriela-medeiros-site-v1
+
+
+Versão atualizada: capa mobile substituída e botões do mobile recalibrados.
